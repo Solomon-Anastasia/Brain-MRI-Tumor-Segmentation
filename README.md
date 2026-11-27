@@ -75,12 +75,10 @@ A CUDA-capable GPU is strongly recommended. The script falls back to CPU, but tr
 | IoU | _TBD_ |
 | Loss | _TBD_ |
 
-You can add result figures here, for example:
+Result figures:
 
-```markdown
 ![Learning curves](images/learning_curves.png)
 ![Predictions](images/predictions.png)
-```
 
 ## Limitations
 
